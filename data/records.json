@@ -52,11 +52,11 @@
   ],
   [
    18,
-   "Ninjas in Pyjamas"
+   "Fnatic"
   ],
   [
    18,
-   "Fnatic"
+   "Ninjas in Pyjamas"
   ],
   [
    18,
@@ -570,11 +570,11 @@
   ],
   "CS2": [
    [
-    149,
+    151,
     "Mirage"
    ],
    [
-    138,
+    139,
     "Inferno"
    ],
    [
@@ -586,11 +586,11 @@
     "Dust II"
    ],
    [
-    112,
+    115,
     "Ancient"
    ],
    [
-    70,
+    71,
     "Anubis"
    ],
    [
@@ -606,7 +606,7 @@
     "Vertigo"
    ],
    [
-    9,
+    10,
     "Cache"
    ]
   ]
@@ -839,6 +839,6 @@
    3
   ]
  ],
- "series": 1460,
- "maps": 2256
+ "series": 1468,
+ "maps": 2264
 }
