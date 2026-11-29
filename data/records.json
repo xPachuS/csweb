@@ -18,11 +18,11 @@
   ],
   [
    1,
-   "SK Gaming"
+   "Ninjas in Pyjamas"
   ],
   [
    1,
-   "Ninjas in Pyjamas"
+   "SK Gaming"
   ],
   [
    1,
@@ -52,11 +52,11 @@
   ],
   [
    18,
-   "Fnatic"
+   "Ninjas in Pyjamas"
   ],
   [
    18,
-   "Ninjas in Pyjamas"
+   "Fnatic"
   ],
   [
    18,
@@ -169,7 +169,7 @@
  ],
  "teamSweeps": [
   [
-   6,
+   7,
    "G2 Esports",
    [
     "2018-boston",
@@ -177,7 +177,8 @@
     "2018-boston",
     "2021-stockholm",
     "2022-antwerp",
-    "2023-paris"
+    "2023-paris",
+    "2026-singapore"
    ]
   ],
   [
@@ -570,23 +571,23 @@
   ],
   "CS2": [
    [
-    151,
+    153,
     "Mirage"
    ],
    [
-    139,
+    141,
     "Inferno"
    ],
    [
-    131,
+    133,
     "Nuke"
    ],
    [
-    128,
+    131,
     "Dust II"
    ],
    [
-    115,
+    116,
     "Ancient"
    ],
    [
@@ -839,6 +840,6 @@
    3
   ]
  ],
- "series": 1468,
- "maps": 2264
+ "series": 1475,
+ "maps": 2274
 }

@@ -1963,11 +1963,26 @@
    "date": "2026-11-29T06:00:00Z",
    "t1": "Ninjas in Pyjamas",
    "t2": "MIBR",
-   "s1": 0,
+   "s1": 1,
    "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
+   "winner": 1,
+   "done": true,
+   "maps": [
+    {
+     "map": "Nuke",
+     "s1": 13,
+     "s2": 10,
+     "winner": 1,
+     "h": [
+      8,
+      5,
+      7,
+      3
+     ],
+     "first": "ct",
+     "hltv": 245212
+    }
+   ],
    "hltv": 2400599
   },
   {
@@ -1981,10 +1996,25 @@
    "t1": "100 Thieves",
    "t2": "Nemiga",
    "s1": 0,
-   "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
+   "s2": 1,
+   "winner": 2,
+   "done": true,
+   "maps": [
+    {
+     "map": "Nuke",
+     "s1": 11,
+     "s2": 13,
+     "winner": 2,
+     "h": [
+      4,
+      7,
+      5,
+      8
+     ],
+     "first": "ct",
+     "hltv": 245213
+    }
+   ],
    "hltv": 2400598
   },
   {
@@ -1994,14 +2024,29 @@
    "slot": "",
    "kind": "",
    "bo": 1,
-   "date": "2026-11-29T07:00:00Z",
+   "date": "2026-11-29T07:10:00Z",
    "t1": "Natus Vincere",
    "t2": "Team Liquid",
-   "s1": 0,
+   "s1": 1,
    "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
+   "winner": 1,
+   "done": true,
+   "maps": [
+    {
+     "map": "Mirage",
+     "s1": 13,
+     "s2": 2,
+     "winner": 1,
+     "h": [
+      3,
+      10,
+      2,
+      0
+     ],
+     "first": "ct",
+     "hltv": 245214
+    }
+   ],
    "hltv": 2400600
   },
   {
@@ -2011,32 +2056,30 @@
    "slot": "",
    "kind": "",
    "bo": 1,
-   "date": "2026-11-29T07:00:00Z",
+   "date": "2026-11-29T07:10:00Z",
    "t1": "The MongolZ",
    "t2": "FlyQuest",
-   "s1": 0,
+   "s1": 1,
    "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
+   "winner": 1,
+   "done": true,
+   "maps": [
+    {
+     "map": "Inferno",
+     "s1": 13,
+     "s2": 8,
+     "winner": 1,
+     "h": [
+      4,
+      9,
+      3,
+      5
+     ],
+     "first": "ct",
+     "hltv": 245215
+    }
+   ],
    "hltv": 2400601
-  },
-  {
-   "id": "s2-U92u6uwlMA-M1",
-   "stage": "s2",
-   "round": "Round 3 Low",
-   "slot": "",
-   "kind": "",
-   "bo": 3,
-   "date": "2026-11-29T08:00:00Z",
-   "t1": "Eternal Fire",
-   "t2": "Lynn Vision",
-   "s1": 0,
-   "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
-   "hltv": 2400603
   },
   {
    "id": "s2-eNLwhjp50T-M1",
@@ -2048,12 +2091,87 @@
    "date": "2026-11-29T08:00:00Z",
    "t1": "G2 Esports",
    "t2": "1W",
-   "s1": 0,
+   "s1": 2,
    "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
+   "winner": 1,
+   "done": true,
+   "maps": [
+    {
+     "map": "Dust II",
+     "s1": 13,
+     "s2": 6,
+     "winner": 1,
+     "h": [
+      5,
+      8,
+      4,
+      2
+     ],
+     "first": "ct",
+     "hltv": 245216
+    },
+    {
+     "map": "Inferno",
+     "s1": 13,
+     "s2": 9,
+     "winner": 1,
+     "h": [
+      9,
+      4,
+      6,
+      3
+     ],
+     "first": "t",
+     "hltv": 245219
+    }
+   ],
    "hltv": 2400602
+  },
+  {
+   "id": "s2-U92u6uwlMA-M1",
+   "stage": "s2",
+   "round": "Round 3 Low",
+   "slot": "",
+   "kind": "",
+   "bo": 3,
+   "date": "2026-11-29T08:20:00Z",
+   "t1": "Eternal Fire",
+   "t2": "Lynn Vision",
+   "s1": 2,
+   "s2": 0,
+   "winner": 1,
+   "done": true,
+   "maps": [
+    {
+     "map": "Ancient",
+     "s1": 13,
+     "s2": 3,
+     "winner": 1,
+     "h": [
+      9,
+      4,
+      0,
+      3
+     ],
+     "first": "t",
+     "hltv": 245217
+    },
+    {
+     "map": "Dust II",
+     "s1": 13,
+     "s2": 2,
+     "winner": 1,
+     "h": [
+      3,
+      10,
+      2,
+      0
+     ],
+     "first": "ct",
+     "hltv": 245218
+    }
+   ],
+   "hltv": 2400603
   },
   {
    "id": "s2-U92u6uwlMA-M2",
@@ -2062,14 +2180,49 @@
    "slot": "",
    "kind": "",
    "bo": 3,
-   "date": "2026-11-29T10:30:00Z",
+   "date": "2026-11-29T10:10:00Z",
    "t1": "Imperial",
    "t2": "PARIVISION",
-   "s1": 0,
-   "s2": 0,
+   "s1": 1,
+   "s2": 1,
    "winner": 0,
    "done": false,
-   "maps": [],
+   "maps": [
+    {
+     "map": "Dust II",
+     "s1": 13,
+     "s2": 7,
+     "winner": 1,
+     "h": [
+      5,
+      8,
+      4,
+      3
+     ],
+     "first": "ct",
+     "hltv": 245221
+    },
+    {
+     "map": "Cache",
+     "s1": 7,
+     "s2": 13,
+     "winner": 2,
+     "h": [
+      6,
+      1,
+      7,
+      6
+     ],
+     "first": "t",
+     "hltv": 245225
+    },
+    {
+     "map": "Inferno",
+     "s1": null,
+     "s2": null,
+     "winner": 0
+    }
+   ],
    "hltv": 2400605
   },
   {
@@ -2079,14 +2232,43 @@
    "slot": "",
    "kind": "",
    "bo": 3,
-   "date": "2026-11-29T10:30:00Z",
+   "date": "2026-11-29T10:20:00Z",
    "t1": "Fut",
    "t2": "Astralis",
-   "s1": 0,
+   "s1": 2,
    "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
+   "winner": 1,
+   "done": true,
+   "maps": [
+    {
+     "map": "Dust II",
+     "s1": 13,
+     "s2": 11,
+     "winner": 1,
+     "h": [
+      6,
+      7,
+      5,
+      6
+     ],
+     "first": "ct",
+     "hltv": 245223
+    },
+    {
+     "map": "Mirage",
+     "s1": 13,
+     "s2": 9,
+     "winner": 1,
+     "h": [
+      4,
+      9,
+      1,
+      8
+     ],
+     "first": "t",
+     "hltv": 245226
+    }
+   ],
    "hltv": 2400604
   },
   {
@@ -3828,6 +4010,6 @@
    }
   }
  },
- "checked": "2026-11-28T17:42:41Z",
+ "checked": "2026-11-29T12:37:28Z",
  "errors": []
 }
