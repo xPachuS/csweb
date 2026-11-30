@@ -18,19 +18,19 @@
   ],
   [
    1,
-   "Ninjas in Pyjamas"
-  ],
-  [
-   1,
    "SK Gaming"
   ],
   [
    1,
-   "Virtus.pro"
+   "Ninjas in Pyjamas"
   ],
   [
    1,
    "Team LDLC.com"
+  ],
+  [
+   1,
+   "Virtus.pro"
   ],
   [
    1,
@@ -575,7 +575,7 @@
     "Mirage"
    ],
    [
-    142,
+    143,
     "Inferno"
    ],
    [
@@ -583,15 +583,15 @@
     "Nuke"
    ],
    [
-    132,
+    133,
     "Dust II"
    ],
    [
-    116,
+    118,
     "Ancient"
    ],
    [
-    71,
+    73,
     "Anubis"
    ],
    [
@@ -607,7 +607,7 @@
     "Vertigo"
    ],
    [
-    11,
+    13,
     "Cache"
    ]
   ]
@@ -840,6 +840,6 @@
    3
   ]
  ],
- "series": 1476,
- "maps": 2277
+ "series": 1479,
+ "maps": 2285
 }

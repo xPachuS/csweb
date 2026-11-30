@@ -26830,6 +26830,74 @@
      1
     ]
    ]
+  ],
+  [
+   "2026-singapore",
+   "s2-JRnxESJMIZ-M1",
+   "Team Liquid",
+   "MIBR",
+   0,
+   2,
+   2,
+   "",
+   [
+    [
+     "Cache",
+     2
+    ],
+    [
+     "Anubis",
+     2
+    ]
+   ]
+  ],
+  [
+   "2026-singapore",
+   "s2-zB3eEZdwid-M1",
+   "1W",
+   "Nemiga",
+   2,
+   1,
+   1,
+   "",
+   [
+    [
+     "Ancient",
+     2
+    ],
+    [
+     "Cache",
+     1
+    ],
+    [
+     "Dust II",
+     1
+    ]
+   ]
+  ],
+  [
+   "2026-singapore",
+   "s2-JRnxESJMIZ-M2",
+   "FlyQuest",
+   "Eternal Fire",
+   2,
+   1,
+   1,
+   "",
+   [
+    [
+     "Ancient",
+     1
+    ],
+    [
+     "Inferno",
+     2
+    ],
+    [
+     "Anubis",
+     1
+    ]
+   ]
   ]
  ]
 }
