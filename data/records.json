@@ -18,19 +18,19 @@
   ],
   [
    1,
-   "SK Gaming"
-  ],
-  [
-   1,
    "Ninjas in Pyjamas"
   ],
   [
    1,
-   "Team LDLC.com"
+   "SK Gaming"
   ],
   [
    1,
    "Virtus.pro"
+  ],
+  [
+   1,
+   "Team LDLC.com"
   ],
   [
    1,
@@ -52,11 +52,11 @@
   ],
   [
    18,
-   "Fnatic"
+   "Ninjas in Pyjamas"
   ],
   [
    18,
-   "Ninjas in Pyjamas"
+   "Fnatic"
   ],
   [
    18,
@@ -144,11 +144,11 @@
   ],
   [
    12,
-   "Vitality"
+   "FURIA"
   ],
   [
    12,
-   "FURIA"
+   "Vitality"
   ],
   [
    11,
@@ -575,7 +575,7 @@
     "Mirage"
    ],
    [
-    141,
+    142,
     "Inferno"
    ],
    [
@@ -583,7 +583,7 @@
     "Nuke"
    ],
    [
-    131,
+    132,
     "Dust II"
    ],
    [
@@ -607,7 +607,7 @@
     "Vertigo"
    ],
    [
-    10,
+    11,
     "Cache"
    ]
   ]
@@ -840,6 +840,6 @@
    3
   ]
  ],
- "series": 1475,
- "maps": 2274
+ "series": 1476,
+ "maps": 2277
 }
