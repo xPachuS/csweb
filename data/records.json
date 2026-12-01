@@ -26,11 +26,11 @@
   ],
   [
    1,
-   "Team LDLC.com"
+   "Virtus.pro"
   ],
   [
    1,
-   "Virtus.pro"
+   "Team LDLC.com"
   ],
   [
    1,
@@ -52,11 +52,11 @@
   ],
   [
    18,
-   "Ninjas in Pyjamas"
+   "Fnatic"
   ],
   [
    18,
-   "Fnatic"
+   "Ninjas in Pyjamas"
   ],
   [
    18,
@@ -571,23 +571,23 @@
   ],
   "CS2": [
    [
-    153,
+    154,
     "Mirage"
    ],
    [
-    143,
+    146,
     "Inferno"
+   ],
+   [
+    134,
+    "Dust II"
    ],
    [
     133,
     "Nuke"
    ],
    [
-    133,
-    "Dust II"
-   ],
-   [
-    118,
+    120,
     "Ancient"
    ],
    [
@@ -607,7 +607,7 @@
     "Vertigo"
    ],
    [
-    13,
+    14,
     "Cache"
    ]
   ]
@@ -840,6 +840,6 @@
    3
   ]
  ],
- "series": 1479,
- "maps": 2285
+ "series": 1482,
+ "maps": 2293
 }
