@@ -18,11 +18,11 @@
   ],
   [
    1,
-   "SK Gaming"
+   "Ninjas in Pyjamas"
   ],
   [
    1,
-   "Ninjas in Pyjamas"
+   "SK Gaming"
   ],
   [
    1,
@@ -52,11 +52,11 @@
   ],
   [
    18,
-   "Fnatic"
+   "Ninjas in Pyjamas"
   ],
   [
    18,
-   "Ninjas in Pyjamas"
+   "Fnatic"
   ],
   [
    18,
@@ -575,23 +575,23 @@
     "Mirage"
    ],
    [
-    146,
+    147,
     "Inferno"
    ],
    [
-    134,
+    135,
     "Dust II"
    ],
    [
-    133,
+    134,
     "Nuke"
    ],
    [
-    120,
+    122,
     "Ancient"
    ],
    [
-    73,
+    74,
     "Anubis"
    ],
    [
@@ -607,7 +607,7 @@
     "Vertigo"
    ],
    [
-    14,
+    16,
     "Cache"
    ]
   ]
@@ -840,6 +840,6 @@
    3
   ]
  ],
- "series": 1482,
- "maps": 2293
+ "series": 1485,
+ "maps": 2301
 }
