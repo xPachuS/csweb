@@ -27382,6 +27382,54 @@
      2
     ]
    ]
+  ],
+  [
+   "2026-singapore",
+   "s3-75GBQNvYqV-M1",
+   "G2 Esports",
+   "Legacy",
+   2,
+   1,
+   1,
+   "",
+   [
+    [
+     "Mirage",
+     2
+    ],
+    [
+     "Inferno",
+     1
+    ],
+    [
+     "Dust II",
+     1
+    ]
+   ]
+  ],
+  [
+   "2026-singapore",
+   "s3-75GBQNvYqV-M2",
+   "MOUZ",
+   "Nemiga",
+   2,
+   1,
+   1,
+   "",
+   [
+    [
+     "Ancient",
+     1
+    ],
+    [
+     "Nuke",
+     2
+    ],
+    [
+     "Dust II",
+     1
+    ]
+   ]
   ]
  ]
 }
