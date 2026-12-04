@@ -27430,6 +27430,138 @@
      1
     ]
    ]
+  ],
+  [
+   "2026-singapore",
+   "s3-75GBQNvYqV-M3",
+   "Natus Vincere",
+   "Vitality",
+   1,
+   2,
+   2,
+   "",
+   [
+    [
+     "Inferno",
+     2
+    ],
+    [
+     "Anubis",
+     1
+    ],
+    [
+     "Cache",
+     2
+    ]
+   ]
+  ],
+  [
+   "2026-singapore",
+   "s3-75GBQNvYqV-M4",
+   "Team Falcons",
+   "Ninjas in Pyjamas",
+   0,
+   2,
+   2,
+   "",
+   [
+    [
+     "Ancient",
+     2
+    ],
+    [
+     "Dust II",
+     2
+    ]
+   ]
+  ],
+  [
+   "2026-singapore",
+   "s3-DQUrheCrcq-M1",
+   "Astralis",
+   "BetBoom Team",
+   1,
+   2,
+   2,
+   "",
+   [
+    [
+     "Mirage",
+     1
+    ],
+    [
+     "Cache",
+     2
+    ],
+    [
+     "Dust II",
+     2
+    ]
+   ]
+  ],
+  [
+   "2026-singapore",
+   "s3-cZX9mejbzu-M1",
+   "Fut",
+   "Team Spirit",
+   2,
+   1,
+   1,
+   "",
+   [
+    [
+     "Dust II",
+     1
+    ],
+    [
+     "Cache",
+     2
+    ],
+    [
+     "Anubis",
+     1
+    ]
+   ]
+  ],
+  [
+   "2026-singapore",
+   "s3-DQUrheCrcq-M2",
+   "Aurora",
+   "100 Thieves",
+   2,
+   0,
+   1,
+   "",
+   [
+    [
+     "Nuke",
+     1
+    ],
+    [
+     "Dust II",
+     1
+    ]
+   ]
+  ],
+  [
+   "2026-singapore",
+   "s3-cZX9mejbzu-M2",
+   "FURIA",
+   "1W",
+   2,
+   0,
+   1,
+   "",
+   [
+    [
+     "Cache",
+     1
+    ],
+    [
+     "Dust II",
+     1
+    ]
+   ]
   ]
  ]
 }

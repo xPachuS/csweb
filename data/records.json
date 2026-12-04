@@ -26,11 +26,11 @@
   ],
   [
    1,
-   "Virtus.pro"
+   "Team LDLC.com"
   ],
   [
    1,
-   "Team LDLC.com"
+   "Virtus.pro"
   ],
   [
    1,
@@ -194,6 +194,17 @@
    ]
   ],
   [
+   5,
+   "FURIA",
+   [
+    "2022-rio",
+    "2025-austin",
+    "2025-budapest",
+    "2026-cologne",
+    "2026-singapore"
+   ]
+  ],
+  [
    4,
    "Natus Vincere",
    [
@@ -221,16 +232,6 @@
     "2018-london",
     "2019-katowice",
     "2024-shanghai"
-   ]
-  ],
-  [
-   4,
-   "FURIA",
-   [
-    "2022-rio",
-    "2025-austin",
-    "2025-budapest",
-    "2026-cologne"
    ]
   ],
   [
@@ -571,27 +572,27 @@
   ],
   "CS2": [
    [
-    165,
+    166,
     "Mirage"
    ],
    [
-    153,
+    154,
     "Inferno"
    ],
    [
-    143,
+    148,
     "Dust II"
    ],
    [
-    140,
+    141,
     "Nuke"
    ],
    [
-    129,
+    130,
     "Ancient"
    ],
    [
-    76,
+    78,
     "Anubis"
    ],
    [
@@ -607,7 +608,7 @@
     "Vertigo"
    ],
    [
-    21,
+    25,
     "Cache"
    ]
   ]
@@ -840,6 +841,6 @@
    3
   ]
  ],
- "series": 1503,
- "maps": 2346
+ "series": 1509,
+ "maps": 2361
 }
