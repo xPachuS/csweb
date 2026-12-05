@@ -4112,10 +4112,39 @@
    "t1": "Nemiga",
    "t2": "Legacy",
    "s1": 0,
-   "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
+   "s2": 2,
+   "winner": 2,
+   "done": true,
+   "maps": [
+    {
+     "map": "Mirage",
+     "s1": 7,
+     "s2": 13,
+     "winner": 2,
+     "h": [
+      4,
+      3,
+      9,
+      4
+     ],
+     "first": "ct",
+     "hltv": 245783
+    },
+    {
+     "map": "Ancient",
+     "s1": 11,
+     "s2": 13,
+     "winner": 2,
+     "h": [
+      5,
+      6,
+      6,
+      7
+     ],
+     "first": "t",
+     "hltv": 245785
+    }
+   ],
    "hltv": 2400781
   },
   {
@@ -4129,28 +4158,40 @@
    "t1": "Ninjas in Pyjamas",
    "t2": "Vitality",
    "s1": 0,
-   "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
+   "s2": 2,
+   "winner": 2,
+   "done": true,
+   "maps": [
+    {
+     "map": "Dust II",
+     "s1": 6,
+     "s2": 13,
+     "winner": 2,
+     "h": [
+      4,
+      2,
+      5,
+      8
+     ],
+     "first": "t",
+     "hltv": 245782
+    },
+    {
+     "map": "Nuke",
+     "s1": 5,
+     "s2": 13,
+     "winner": 2,
+     "h": [
+      2,
+      3,
+      3,
+      10
+     ],
+     "first": "t",
+     "hltv": 245784
+    }
+   ],
    "hltv": 2400780
-  },
-  {
-   "id": "s3-BNpYwOwObe-M2",
-   "stage": "s3",
-   "round": "Round 4 Low",
-   "slot": "",
-   "kind": "",
-   "bo": 3,
-   "date": "2026-12-05T08:30:00Z",
-   "t1": "Natus Vincere",
-   "t2": "BetBoom Team",
-   "s1": 0,
-   "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
-   "hltv": 2400783
   },
   {
    "id": "s3-ThjoCafcYb-M2",
@@ -4159,15 +4200,79 @@
    "slot": "",
    "kind": "",
    "bo": 3,
-   "date": "2026-12-05T08:30:00Z",
+   "date": "2026-12-05T08:00:00Z",
    "t1": "1W",
    "t2": "MOUZ",
+   "s1": 0,
+   "s2": 1,
+   "winner": 0,
+   "done": false,
+   "maps": [
+    {
+     "map": "Inferno",
+     "s1": 3,
+     "s2": 13,
+     "winner": 2,
+     "h": [
+      0,
+      3,
+      9,
+      4
+     ],
+     "first": "ct",
+     "hltv": 245786
+    },
+    {
+     "map": "Cache",
+     "s1": null,
+     "s2": null,
+     "winner": 0
+    },
+    {
+     "map": "Dust II",
+     "s1": null,
+     "s2": null,
+     "winner": 0
+    }
+   ],
+   "hltv": 2400782
+  },
+  {
+   "id": "s3-BNpYwOwObe-M2",
+   "stage": "s3",
+   "round": "Round 4 Low",
+   "slot": "",
+   "kind": "",
+   "bo": 3,
+   "date": "2026-12-05T08:25:00Z",
+   "t1": "Natus Vincere",
+   "t2": "BetBoom Team",
    "s1": 0,
    "s2": 0,
    "winner": 0,
    "done": false,
-   "maps": [],
-   "hltv": 2400782
+   "maps": [
+    {
+     "map": "Mirage",
+     "s1": 6,
+     "s2": 6,
+     "winner": 0,
+     "first": "ct"
+    },
+    {
+     "map": "Ancient",
+     "s1": null,
+     "s2": null,
+     "winner": 0
+    },
+    {
+     "map": "Anubis",
+     "s1": null,
+     "s2": null,
+     "winner": 0
+    }
+   ],
+   "hltv": 2400783
   },
   {
    "id": "s3-BNpYwOwObe-M3",
@@ -5318,6 +5423,6 @@
    }
   }
  },
- "checked": "2026-12-04T18:23:39Z",
+ "checked": "2026-12-05T09:13:29Z",
  "errors": []
 }
