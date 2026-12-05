@@ -18,11 +18,11 @@
   ],
   [
    1,
-   "Ninjas in Pyjamas"
+   "SK Gaming"
   ],
   [
    1,
-   "SK Gaming"
+   "Ninjas in Pyjamas"
   ],
   [
    1,
@@ -52,11 +52,11 @@
   ],
   [
    18,
-   "Fnatic"
+   "Ninjas in Pyjamas"
   ],
   [
    18,
-   "Ninjas in Pyjamas"
+   "Fnatic"
   ],
   [
    18,
@@ -144,11 +144,11 @@
   ],
   [
    12,
-   "Vitality"
+   "FURIA"
   ],
   [
    12,
-   "FURIA"
+   "Vitality"
   ],
   [
    11,
@@ -572,23 +572,23 @@
   ],
   "CS2": [
    [
-    167,
+    168,
     "Mirage"
    ],
    [
-    154,
+    156,
     "Inferno"
    ],
    [
-    149,
+    151,
     "Dust II"
    ],
    [
-    142,
+    143,
     "Nuke"
    ],
    [
-    131,
+    133,
     "Ancient"
    ],
    [
@@ -608,7 +608,7 @@
     "Vertigo"
    ],
    [
-    25,
+    27,
     "Cache"
    ]
   ]
@@ -841,6 +841,6 @@
    3
   ]
  ],
- "series": 1511,
- "maps": 2365
+ "series": 1515,
+ "maps": 2375
 }

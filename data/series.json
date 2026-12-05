@@ -27602,6 +27602,94 @@
      2
     ]
    ]
+  ],
+  [
+   "2026-singapore",
+   "s3-ThjoCafcYb-M2",
+   "1W",
+   "MOUZ",
+   2,
+   1,
+   1,
+   "",
+   [
+    [
+     "Inferno",
+     2
+    ],
+    [
+     "Cache",
+     1
+    ],
+    [
+     "Dust II",
+     1
+    ]
+   ]
+  ],
+  [
+   "2026-singapore",
+   "s3-BNpYwOwObe-M2",
+   "Natus Vincere",
+   "BetBoom Team",
+   2,
+   0,
+   1,
+   "",
+   [
+    [
+     "Mirage",
+     1
+    ],
+    [
+     "Ancient",
+     1
+    ]
+   ]
+  ],
+  [
+   "2026-singapore",
+   "s3-BNpYwOwObe-M3",
+   "Aurora",
+   "Team Falcons",
+   2,
+   1,
+   1,
+   "",
+   [
+    [
+     "Dust II",
+     1
+    ],
+    [
+     "Inferno",
+     2
+    ],
+    [
+     "Cache",
+     1
+    ]
+   ]
+  ],
+  [
+   "2026-singapore",
+   "s3-ThjoCafcYb-M3",
+   "G2 Esports",
+   "Team Spirit",
+   2,
+   0,
+   1,
+   "",
+   [
+    [
+     "Nuke",
+     1
+    ],
+    [
+     "Ancient",
+     1
+    ]
+   ]
   ]
  ]
 }
