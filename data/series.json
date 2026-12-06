@@ -27690,6 +27690,74 @@
      1
     ]
    ]
+  ],
+  [
+   "2026-singapore",
+   "s3-nMAS81fhHV-M1",
+   "Ninjas in Pyjamas",
+   "Legacy",
+   2,
+   1,
+   1,
+   "",
+   [
+    [
+     "Inferno",
+     2
+    ],
+    [
+     "Ancient",
+     1
+    ],
+    [
+     "Mirage",
+     1
+    ]
+   ]
+  ],
+  [
+   "2026-singapore",
+   "s3-nMAS81fhHV-M2",
+   "Natus Vincere",
+   "Aurora",
+   2,
+   0,
+   1,
+   "",
+   [
+    [
+     "Dust II",
+     1
+    ],
+    [
+     "Mirage",
+     1
+    ]
+   ]
+  ],
+  [
+   "2026-singapore",
+   "s3-nMAS81fhHV-M3",
+   "MOUZ",
+   "Team Spirit",
+   1,
+   2,
+   2,
+   "",
+   [
+    [
+     "Ancient",
+     1
+    ],
+    [
+     "Mirage",
+     2
+    ],
+    [
+     "Dust II",
+     2
+    ]
+   ]
   ]
  ]
 }
