@@ -726,7 +726,7 @@
    "done": true,
    "maps": [
     {
-     "map": "Mirage",
+     "map": "Anubis",
      "s1": 13,
      "s2": 10,
      "winner": 1,
@@ -5666,6 +5666,6 @@
    }
   }
  },
- "checked": "2026-12-06T16:30:34Z",
+ "checked": "2026-12-07T15:07:16Z",
  "errors": []
 }
