@@ -1,8 +1,8 @@
 {
  "current": "2026-singapore",
  "source": "Liquipedia (CC-BY-SA 3.0)",
- "checked": "2026-12-08T15:47:58Z",
- "calls": 3,
+ "checked": "2026-12-09T01:28:51Z",
+ "calls": 1,
  "majors": [
   {
    "id": "2013-jonkoping",
@@ -723,10 +723,11 @@
    "loaded": true,
    "frozen": false,
    "checked": "2026-12-08T15:47:58Z",
-   "empty": [],
-   "tries_empty": 0,
+   "error": "",
+   "tries": 0,
    "parser": 5,
-   "tries": 0
+   "empty": [],
+   "tries_empty": 0
   },
   {
    "id": "2027-buenos-aires",
@@ -787,7 +788,11 @@
    "tries_empty": 0
   }
  ],
- "errors": [],
- "alerts": [],
- "alertRuns": 0
+ "errors": [
+  "PGL Major Singapore 2026: <urlopen error [Errno 101] Network is unreachable>"
+ ],
+ "alerts": [
+  "El Major del Pick'em no se pudo actualizar: PGL Major Singapore 2026: <urlopen error [Errno 101] Network is unreachable>"
+ ],
+ "alertRuns": 1
 }

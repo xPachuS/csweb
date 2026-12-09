@@ -5666,6 +5666,8 @@
    }
   }
  },
- "checked": "2026-12-07T15:07:16Z",
- "errors": []
+ "checked": "2026-12-09T01:28:51Z",
+ "errors": [
+  "PGL Major Singapore 2026: <urlopen error [Errno 101] Network is unreachable>"
+ ]
 }
