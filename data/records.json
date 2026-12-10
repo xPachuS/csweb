@@ -18,19 +18,19 @@
   ],
   [
    1,
-   "SK Gaming"
-  ],
-  [
-   1,
    "Ninjas in Pyjamas"
   ],
   [
    1,
-   "Virtus.pro"
+   "SK Gaming"
   ],
   [
    1,
    "Team LDLC.com"
+  ],
+  [
+   1,
+   "Virtus.pro"
   ],
   [
    1,
@@ -580,19 +580,19 @@
     "Inferno"
    ],
    [
-    153,
+    154,
     "Dust II"
    ],
    [
-    143,
+    144,
     "Nuke"
    ],
    [
-    135,
+    136,
     "Ancient"
    ],
    [
-    79,
+    80,
     "Anubis"
    ],
    [
@@ -841,6 +841,6 @@
    3
   ]
  ],
- "series": 1518,
- "maps": 2383
+ "series": 1520,
+ "maps": 2387
 }

@@ -4606,11 +4606,40 @@
    "date": "2026-12-10T09:00:00Z",
    "t1": "G2 Esports",
    "t2": "Ninjas in Pyjamas",
-   "s1": 0,
+   "s1": 2,
    "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
+   "winner": 1,
+   "done": true,
+   "maps": [
+    {
+     "map": "Nuke",
+     "s1": 13,
+     "s2": 10,
+     "winner": 1,
+     "h": [
+      6,
+      7,
+      5,
+      5
+     ],
+     "first": "ct",
+     "hltv": 246234
+    },
+    {
+     "map": "Anubis",
+     "s1": 13,
+     "s2": 9,
+     "winner": 1,
+     "h": [
+      8,
+      5,
+      5,
+      4
+     ],
+     "first": "t",
+     "hltv": 246239
+    }
+   ],
    "hltv": 2400789
   },
   {
@@ -4620,14 +4649,43 @@
    "slot": "R1M4",
    "kind": "qf",
    "bo": 3,
-   "date": "2026-12-10T12:00:00Z",
+   "date": "2026-12-10T12:25:00Z",
    "t1": "Natus Vincere",
    "t2": "Fut",
-   "s1": 0,
+   "s1": 2,
    "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
+   "winner": 1,
+   "done": true,
+   "maps": [
+    {
+     "map": "Ancient",
+     "s1": 13,
+     "s2": 10,
+     "winner": 1,
+     "h": [
+      8,
+      5,
+      6,
+      4
+     ],
+     "first": "t",
+     "hltv": 246246
+    },
+    {
+     "map": "Dust II",
+     "s1": 13,
+     "s2": 11,
+     "winner": 1,
+     "h": [
+      5,
+      8,
+      4,
+      7
+     ],
+     "first": "ct",
+     "hltv": 246248
+    }
+   ],
    "hltv": 2400790
   },
   {
@@ -4672,8 +4730,8 @@
    "kind": "sf",
    "bo": 3,
    "date": "2026-12-12T09:00:00Z",
-   "t1": "TBD",
-   "t2": "TBD",
+   "t1": "G2 Esports",
+   "t2": "Natus Vincere",
    "s1": 0,
    "s2": 0,
    "winner": 0,
@@ -5666,6 +5724,6 @@
    }
   }
  },
- "checked": "2026-12-09T13:32:22Z",
+ "checked": "2026-12-10T20:11:07Z",
  "errors": []
 }
