@@ -4698,11 +4698,40 @@
    "date": "2026-12-11T09:00:00Z",
    "t1": "1W",
    "t2": "Vitality",
-   "s1": 0,
+   "s1": 1,
    "s2": 0,
    "winner": 0,
    "done": false,
-   "maps": [],
+   "maps": [
+    {
+     "map": "Cache",
+     "s1": 13,
+     "s2": 11,
+     "winner": 1,
+     "h": [
+      5,
+      8,
+      4,
+      7
+     ],
+     "first": "t",
+     "hltv": 246272
+    },
+    {
+     "map": "Inferno",
+     "s1": null,
+     "s2": null,
+     "winner": 0,
+     "first": "t"
+    },
+    {
+     "map": "Mirage",
+     "s1": null,
+     "s2": null,
+     "winner": 0,
+     "first": "t"
+    }
+   ],
    "hltv": 2400791
   },
   {
@@ -5724,6 +5753,6 @@
    }
   }
  },
- "checked": "2026-12-10T20:11:07Z",
+ "checked": "2026-12-11T10:23:09Z",
  "errors": []
 }
