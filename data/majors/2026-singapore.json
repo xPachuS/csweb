@@ -4809,10 +4809,39 @@
    "t1": "G2 Esports",
    "t2": "Natus Vincere",
    "s1": 0,
-   "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
+   "s2": 2,
+   "winner": 2,
+   "done": true,
+   "maps": [
+    {
+     "map": "Mirage",
+     "s1": 9,
+     "s2": 13,
+     "winner": 2,
+     "h": [
+      3,
+      6,
+      6,
+      7
+     ],
+     "first": "ct",
+     "hltv": 246307
+    },
+    {
+     "map": "Dust II",
+     "s1": 4,
+     "s2": 13,
+     "winner": 2,
+     "h": [
+      3,
+      1,
+      4,
+      9
+     ],
+     "first": "t",
+     "hltv": 246309
+    }
+   ],
    "hltv": 2400793
   },
   {
@@ -4825,11 +4854,40 @@
    "date": "2026-12-12T12:00:00Z",
    "t1": "FURIA",
    "t2": "1W",
-   "s1": 0,
+   "s1": 2,
    "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
+   "winner": 1,
+   "done": true,
+   "maps": [
+    {
+     "map": "Cache",
+     "s1": 13,
+     "s2": 2,
+     "winner": 1,
+     "h": [
+      3,
+      10,
+      2,
+      0
+     ],
+     "first": "ct",
+     "hltv": 246315
+    },
+    {
+     "map": "Dust II",
+     "s1": 13,
+     "s2": 9,
+     "winner": 1,
+     "h": [
+      7,
+      6,
+      4,
+      5
+     ],
+     "first": "t",
+     "hltv": 246318
+    }
+   ],
    "hltv": 2400794
   },
   {
@@ -4840,8 +4898,8 @@
    "kind": "final",
    "bo": 5,
    "date": "2026-12-13T10:00:00Z",
-   "t1": "TBD",
-   "t2": "TBD",
+   "t1": "FURIA",
+   "t2": "Natus Vincere",
    "s1": 0,
    "s2": 0,
    "winner": 0,
@@ -5800,6 +5858,6 @@
    }
   }
  },
- "checked": "2026-12-12T03:37:56Z",
+ "checked": "2026-12-12T18:56:36Z",
  "errors": []
 }

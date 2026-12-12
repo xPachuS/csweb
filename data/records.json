@@ -26,11 +26,11 @@
   ],
   [
    1,
-   "Team LDLC.com"
+   "Virtus.pro"
   ],
   [
    1,
-   "Virtus.pro"
+   "Team LDLC.com"
   ],
   [
    1,
@@ -144,11 +144,11 @@
   ],
   [
    12,
-   "Vitality"
+   "FURIA"
   ],
   [
    12,
-   "FURIA"
+   "Vitality"
   ],
   [
    11,
@@ -572,7 +572,7 @@
   ],
   "CS2": [
    [
-    171,
+    172,
     "Mirage"
    ],
    [
@@ -580,7 +580,7 @@
     "Inferno"
    ],
    [
-    155,
+    157,
     "Dust II"
    ],
    [
@@ -604,7 +604,7 @@
     "Train"
    ],
    [
-    28,
+    29,
     "Cache"
    ],
    [
@@ -841,6 +841,6 @@
    3
   ]
  ],
- "series": 1522,
- "maps": 2392
+ "series": 1524,
+ "maps": 2396
 }
