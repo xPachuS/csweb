@@ -4698,10 +4698,10 @@
    "date": "2026-12-11T09:00:00Z",
    "t1": "1W",
    "t2": "Vitality",
-   "s1": 1,
+   "s1": 2,
    "s2": 0,
-   "winner": 0,
-   "done": false,
+   "winner": 1,
+   "done": true,
    "maps": [
     {
      "map": "Cache",
@@ -4719,17 +4719,17 @@
     },
     {
      "map": "Inferno",
-     "s1": null,
-     "s2": null,
-     "winner": 0,
-     "first": "t"
-    },
-    {
-     "map": "Mirage",
-     "s1": null,
-     "s2": null,
-     "winner": 0,
-     "first": "t"
+     "s1": 13,
+     "s2": 7,
+     "winner": 1,
+     "h": [
+      5,
+      8,
+      0,
+      7
+     ],
+     "first": "t",
+     "hltv": 246275
     }
    ],
    "hltv": 2400791
@@ -4741,14 +4741,61 @@
    "slot": "R1M1",
    "kind": "qf",
    "bo": 3,
-   "date": "2026-12-11T12:00:00Z",
+   "date": "2026-12-11T12:40:00Z",
    "t1": "FURIA",
    "t2": "Team Spirit",
-   "s1": 0,
-   "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
+   "s1": 2,
+   "s2": 1,
+   "winner": 1,
+   "done": true,
+   "maps": [
+    {
+     "map": "Ancient",
+     "s1": 10,
+     "s2": 13,
+     "winner": 2,
+     "h": [
+      3,
+      7,
+      5,
+      8
+     ],
+     "first": "ct",
+     "hltv": 246278
+    },
+    {
+     "map": "Dust II",
+     "s1": 16,
+     "s2": 14,
+     "winner": 1,
+     "h": [
+      9,
+      3,
+      9,
+      3
+     ],
+     "ot": [
+      4,
+      2
+     ],
+     "first": "t",
+     "hltv": 246283
+    },
+    {
+     "map": "Mirage",
+     "s1": 13,
+     "s2": 8,
+     "winner": 1,
+     "h": [
+      7,
+      6,
+      6,
+      2
+     ],
+     "first": "ct",
+     "hltv": 246286
+    }
+   ],
    "hltv": 2400792
   },
   {
@@ -4776,8 +4823,8 @@
    "kind": "sf",
    "bo": 3,
    "date": "2026-12-12T12:00:00Z",
-   "t1": "TBD",
-   "t2": "TBD",
+   "t1": "FURIA",
+   "t2": "1W",
    "s1": 0,
    "s2": 0,
    "winner": 0,
@@ -5753,6 +5800,6 @@
    }
   }
  },
- "checked": "2026-12-11T10:23:09Z",
+ "checked": "2026-12-12T03:37:56Z",
  "errors": []
 }
