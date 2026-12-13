@@ -1,7 +1,7 @@
 {
  "current": "2026-singapore",
  "source": "Liquipedia (CC-BY-SA 3.0)",
- "checked": "2026-12-13T07:54:19Z",
+ "checked": "2026-12-13T23:32:01Z",
  "calls": 3,
  "majors": [
   {
@@ -711,9 +711,9 @@
    "year": 2026,
    "game": "CS2",
    "status": "live",
-   "champion": "",
-   "runnerup": "",
-   "final": "",
+   "champion": "FURIA",
+   "runnerup": "Natus Vincere",
+   "final": "3-1",
    "mvp": "",
    "prize": 1250000,
    "venue": "[https://www.thekallang.com.sg/venues-facilities/singapore-indoor-stadium Singapore Indoor Stadium]",
@@ -722,7 +722,7 @@
    "pickem": true,
    "loaded": true,
    "frozen": false,
-   "checked": "2026-12-13T07:54:19Z",
+   "checked": "2026-12-13T23:32:01Z",
    "empty": [],
    "tries_empty": 0,
    "parser": 5,

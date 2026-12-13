@@ -4897,14 +4897,71 @@
    "slot": "R3M1",
    "kind": "final",
    "bo": 5,
-   "date": "2026-12-13T10:00:00Z",
+   "date": "2026-12-13T10:45:00Z",
    "t1": "FURIA",
    "t2": "Natus Vincere",
-   "s1": 0,
-   "s2": 0,
-   "winner": 0,
-   "done": false,
-   "maps": [],
+   "s1": 3,
+   "s2": 1,
+   "winner": 1,
+   "done": true,
+   "maps": [
+    {
+     "map": "Dust II",
+     "s1": 13,
+     "s2": 5,
+     "winner": 1,
+     "h": [
+      10,
+      3,
+      3,
+      2
+     ],
+     "first": "t",
+     "hltv": 246340
+    },
+    {
+     "map": "Ancient",
+     "s1": 13,
+     "s2": 7,
+     "winner": 1,
+     "h": [
+      4,
+      9,
+      3,
+      4
+     ],
+     "first": "ct",
+     "hltv": 246342
+    },
+    {
+     "map": "Inferno",
+     "s1": 8,
+     "s2": 13,
+     "winner": 2,
+     "h": [
+      4,
+      4,
+      5,
+      8
+     ],
+     "first": "t",
+     "hltv": 246344
+    },
+    {
+     "map": "Cache",
+     "s1": 13,
+     "s2": 4,
+     "winner": 1,
+     "h": [
+      4,
+      9,
+      3,
+      1
+     ],
+     "first": "ct",
+     "hltv": 246346
+    }
+   ],
    "hltv": 2400796
   }
  ],
@@ -5858,6 +5915,6 @@
    }
   }
  },
- "checked": "2026-12-12T18:56:36Z",
+ "checked": "2026-12-13T23:32:01Z",
  "errors": []
 }

@@ -18,11 +18,11 @@
   ],
   [
    1,
-   "SK Gaming"
+   "Ninjas in Pyjamas"
   ],
   [
    1,
-   "Ninjas in Pyjamas"
+   "SK Gaming"
   ],
   [
    1,
@@ -310,7 +310,7 @@
   ],
   [
    3,
-   "ropz"
+   "FalleN"
   ]
  ],
  "playerMajors": [
@@ -576,11 +576,11 @@
     "Mirage"
    ],
    [
-    158,
+    159,
     "Inferno"
    ],
    [
-    157,
+    158,
     "Dust II"
    ],
    [
@@ -588,7 +588,7 @@
     "Nuke"
    ],
    [
-    137,
+    138,
     "Ancient"
    ],
    [
@@ -604,7 +604,7 @@
     "Train"
    ],
    [
-    29,
+    30,
     "Cache"
    ],
    [
@@ -839,8 +839,17 @@
    0,
    1,
    3
+  ],
+  [
+   "2026-singapore",
+   "FURIA",
+   "Natus Vincere",
+   3,
+   1,
+   1,
+   4
   ]
  ],
- "series": 1524,
- "maps": 2396
+ "series": 1525,
+ "maps": 2400
 }
