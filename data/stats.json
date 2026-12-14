@@ -60,8 +60,8 @@
    "majors": [
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 18,
+     "place": "Stage 3",
      "w": 6,
      "l": 7,
      "roster": [
@@ -121,8 +121,8 @@
    "majors": [
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 3,
+     "place": "Semifinales",
      "w": 7,
      "l": 3
     }
@@ -376,8 +376,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 20,
+     "place": "Stage 1",
      "w": 1,
      "l": 3
     }
@@ -952,8 +952,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 18,
+     "place": "Stage 3",
      "w": 3,
      "l": 4,
      "roster": [
@@ -1079,8 +1079,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 18,
+     "place": "Stage 3",
      "w": 2,
      "l": 3,
      "roster": [
@@ -1614,8 +1614,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 18,
+     "place": "Stage 3",
      "w": 1,
      "l": 3,
      "roster": [
@@ -1807,8 +1807,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 20,
+     "place": "Stage 1",
      "w": 1,
      "l": 3,
      "roster": [
@@ -2740,8 +2740,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 20,
+     "place": "Stage 1",
      "w": 0,
      "l": 3,
      "roster": [
@@ -3342,8 +3342,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 19,
+     "place": "Stage 2",
      "w": 4,
      "l": 4,
      "roster": [
@@ -3829,8 +3829,8 @@
     808,
     636
    ],
-   "titles": 0,
-   "finals": 1
+   "titles": 1,
+   "finals": 2
   },
   "FaZe Clan": {
    "majors": [
@@ -4076,8 +4076,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 20,
+     "place": "Stage 1",
      "w": 1,
      "l": 3,
      "roster": [
@@ -4531,8 +4531,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 19,
+     "place": "Stage 2",
      "w": 5,
      "l": 3,
      "roster": [
@@ -4955,8 +4955,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 5,
+     "place": "Cuartos de final",
      "w": 6,
      "l": 1
     }
@@ -5270,8 +5270,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 3,
+     "place": "Semifinales",
      "w": 7,
      "l": 2,
      "roster": [
@@ -5428,8 +5428,8 @@
    "majors": [
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 20,
+     "place": "Stage 1",
      "w": 0,
      "l": 3,
      "roster": [
@@ -6065,8 +6065,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 20,
+     "place": "Stage 1",
      "w": 2,
      "l": 3,
      "roster": [
@@ -6615,8 +6615,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 19,
+     "place": "Stage 2",
      "w": 3,
      "l": 5,
      "roster": [
@@ -7039,8 +7039,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 18,
+     "place": "Stage 3",
      "w": 2,
      "l": 3,
      "roster": [
@@ -7316,8 +7316,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 19,
+     "place": "Stage 2",
      "w": 3,
      "l": 5,
      "roster": [
@@ -7429,8 +7429,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 20,
+     "place": "Stage 1",
      "w": 2,
      "l": 3,
      "roster": [
@@ -7617,8 +7617,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 19,
+     "place": "Stage 2",
      "w": 2,
      "l": 3,
      "roster": [
@@ -7967,8 +7967,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 18,
+     "place": "Stage 3",
      "w": 2,
      "l": 3,
      "roster": [
@@ -8860,7 +8860,7 @@
     1321
    ],
    "titles": 2,
-   "finals": 6
+   "finals": 7
   },
   "Nemiga": {
    "majors": [
@@ -8873,8 +8873,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 18,
+     "place": "Stage 3",
      "w": 4,
      "l": 5
     }
@@ -9187,8 +9187,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 5,
+     "place": "Cuartos de final",
      "w": 9,
      "l": 4,
      "roster": [
@@ -9746,8 +9746,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 19,
+     "place": "Stage 2",
      "w": 4,
      "l": 4,
      "roster": [
@@ -11444,8 +11444,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 18,
+     "place": "Stage 3",
      "w": 1,
      "l": 3,
      "roster": [
@@ -11928,8 +11928,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 19,
+     "place": "Stage 2",
      "w": 4,
      "l": 4,
      "roster": [
@@ -12163,8 +12163,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 5,
+     "place": "Cuartos de final",
      "w": 3,
      "l": 3,
      "roster": [
@@ -12660,8 +12660,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 19,
+     "place": "Stage 2",
      "w": 2,
      "l": 3,
      "roster": [
@@ -13619,8 +13619,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 5,
+     "place": "Cuartos de final",
      "w": 3,
      "l": 2,
      "roster": [
@@ -13803,8 +13803,8 @@
     },
     {
      "id": "2026-singapore",
-     "rank": null,
-     "place": "En juego",
+     "rank": 20,
+     "place": "Stage 1",
      "w": 2,
      "l": 3,
      "roster": [
@@ -14326,8 +14326,8 @@
      "id": "2026-singapore",
      "team": "The MongolZ",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -14438,8 +14438,8 @@
      "id": "2026-singapore",
      "team": "Ninjas in Pyjamas",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -14469,8 +14469,8 @@
      "id": "2026-singapore",
      "team": "Legacy",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -14916,8 +14916,8 @@
      "id": "2026-singapore",
      "team": "FlyQuest",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -15470,8 +15470,8 @@
      "id": "2026-singapore",
      "team": "Legacy",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -15501,8 +15501,8 @@
      "id": "2026-singapore",
      "team": "GOSH",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -15541,8 +15541,8 @@
      "id": "2026-singapore",
      "team": "Aurora",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -15845,8 +15845,8 @@
      "id": "2026-singapore",
      "team": "FlyQuest",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -16416,8 +16416,8 @@
      "id": "2026-singapore",
      "team": "The MongolZ",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -16449,8 +16449,8 @@
      "id": "2026-singapore",
      "team": "GOSH",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -16712,8 +16712,8 @@
      "id": "2026-singapore",
      "team": "BetBoom Team",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -16971,8 +16971,8 @@
      "id": "2026-singapore",
      "team": "HEROIC",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -17171,8 +17171,8 @@
      "id": "2026-singapore",
      "team": "Lynn Vision",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -17542,8 +17542,8 @@
      "id": "2026-singapore",
      "team": "Imperial",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -17681,8 +17681,8 @@
      "id": "2026-singapore",
      "team": "HEROIC",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -17827,8 +17827,8 @@
      "id": "2026-singapore",
      "team": "DENDELE CS",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -17846,8 +17846,8 @@
      "id": "2026-singapore",
      "team": "The MongolZ",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -17995,8 +17995,8 @@
      "id": "2026-singapore",
      "team": "Chinggis Warriors",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -18057,8 +18057,8 @@
      "id": "2026-singapore",
      "team": "Wildcard",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -18107,8 +18107,8 @@
      "id": "2026-singapore",
      "team": "DENDELE CS",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -18119,8 +18119,8 @@
      "id": "2026-singapore",
      "team": "BetBoom Team",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -18260,8 +18260,8 @@
      "id": "2026-singapore",
      "team": "PARIVISION",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -18497,8 +18497,8 @@
      "id": "2026-singapore",
      "team": "Imperial",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -18789,8 +18789,8 @@
      "id": "2026-singapore",
      "team": "M80",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -18832,8 +18832,8 @@
      "id": "2026-singapore",
      "team": "100 Thieves",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -19194,8 +19194,8 @@
      "id": "2026-singapore",
      "team": "BetBoom Team",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -19213,8 +19213,8 @@
      "id": "2026-singapore",
      "team": "DENDELE CS",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -19260,8 +19260,8 @@
      "id": "2026-singapore",
      "team": "Team Spirit",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -19472,8 +19472,8 @@
      "id": "2026-singapore",
      "team": "Legacy",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -19989,8 +19989,8 @@
      "id": "2026-singapore",
      "team": "Team Liquid",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -20053,8 +20053,8 @@
      "id": "2026-singapore",
      "team": "Lynn Vision",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -20072,8 +20072,8 @@
      "id": "2026-singapore",
      "team": "FaZe Clan",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -20506,8 +20506,8 @@
      "id": "2026-singapore",
      "team": "Eternal Fire",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -21043,8 +21043,8 @@
      "id": "2026-singapore",
      "team": "BetBoom Team",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -21149,8 +21149,8 @@
      "id": "2026-singapore",
      "team": "PARIVISION",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -21241,8 +21241,8 @@
      "id": "2026-singapore",
      "team": "Vitality",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -21356,8 +21356,8 @@
      "id": "2026-singapore",
      "team": "Team Liquid",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -21629,8 +21629,8 @@
      "id": "2026-singapore",
      "team": "Wildcard",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -21829,8 +21829,8 @@
      "id": "2026-singapore",
      "team": "FaZe Clan",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -21886,8 +21886,8 @@
      "id": "2026-singapore",
      "team": "Chinggis Warriors",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -21931,8 +21931,8 @@
      "id": "2026-singapore",
      "team": "DENDELE CS",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -22065,8 +22065,8 @@
      "id": "2026-singapore",
      "team": "100 Thieves",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -22168,8 +22168,8 @@
      "id": "2026-singapore",
      "team": "100 Thieves",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -22501,8 +22501,8 @@
      "id": "2026-singapore",
      "team": "FaZe Clan",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -22682,8 +22682,8 @@
      "id": "2026-singapore",
      "team": "Lynn Vision",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -22795,8 +22795,8 @@
      "id": "2026-singapore",
      "team": "Team Spirit",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -23163,8 +23163,8 @@
      "id": "2026-singapore",
      "team": "G2 Esports",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 3,
+     "place": "Semifinales"
     }
    ]
   },
@@ -23234,8 +23234,8 @@
      "id": "2026-singapore",
      "team": "Wildcard",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -23361,8 +23361,8 @@
      "id": "2026-singapore",
      "team": "PARIVISION",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -23583,8 +23583,8 @@
      "id": "2026-singapore",
      "team": "G2 Esports",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 3,
+     "place": "Semifinales"
     }
    ]
   },
@@ -23628,8 +23628,8 @@
      "id": "2026-singapore",
      "team": "Eternal Fire",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -23912,8 +23912,8 @@
      "id": "2026-singapore",
      "team": "FlyQuest",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -23964,8 +23964,8 @@
      "id": "2026-singapore",
      "team": "MIBR",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -24137,8 +24137,8 @@
      "id": "2026-singapore",
      "team": "Astralis",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -24288,8 +24288,8 @@
      "id": "2026-singapore",
      "team": "PARIVISION",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -24378,8 +24378,8 @@
      "id": "2026-singapore",
      "team": "M80",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -24397,8 +24397,8 @@
      "id": "2026-singapore",
      "team": "FaZe Clan",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -24416,8 +24416,8 @@
      "id": "2026-singapore",
      "team": "FaZe Clan",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -24621,8 +24621,8 @@
      "id": "2026-singapore",
      "team": "Aurora",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -24778,8 +24778,8 @@
      "id": "2026-singapore",
      "team": "FlyQuest",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -24832,8 +24832,8 @@
      "id": "2026-singapore",
      "team": "Vitality",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -24948,8 +24948,8 @@
      "id": "2026-singapore",
      "team": "Team Liquid",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -24993,8 +24993,8 @@
      "id": "2026-singapore",
      "team": "Eternal Fire",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -25080,8 +25080,8 @@
      "id": "2026-singapore",
      "team": "Team Liquid",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -25676,8 +25676,8 @@
      "id": "2026-singapore",
      "team": "Team Falcons",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -26290,8 +26290,8 @@
      "id": "2026-singapore",
      "team": "DENDELE CS",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -26420,8 +26420,8 @@
      "id": "2026-singapore",
      "team": "Ninjas in Pyjamas",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -26862,8 +26862,8 @@
      "id": "2026-singapore",
      "team": "Eternal Fire",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -26964,8 +26964,8 @@
      "id": "2026-singapore",
      "team": "Team Falcons",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -27018,8 +27018,8 @@
      "id": "2026-singapore",
      "team": "Aurora",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -27094,8 +27094,8 @@
      "id": "2026-singapore",
      "team": "M80",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -27160,8 +27160,8 @@
      "id": "2026-singapore",
      "team": "Legacy",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -27285,8 +27285,8 @@
      "id": "2026-singapore",
      "team": "MIBR",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -27417,8 +27417,8 @@
      "id": "2026-singapore",
      "team": "MIBR",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -27679,8 +27679,8 @@
      "id": "2026-singapore",
      "team": "Team Falcons",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -27705,8 +27705,8 @@
      "id": "2026-singapore",
      "team": "M80",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -27773,8 +27773,8 @@
      "id": "2026-singapore",
      "team": "The MongolZ",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -27919,8 +27919,8 @@
      "id": "2026-singapore",
      "team": "GOSH",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -27980,8 +27980,8 @@
      "id": "2026-singapore",
      "team": "Team Spirit",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -28006,8 +28006,8 @@
      "id": "2026-singapore",
      "team": "BetBoom Team",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -28185,8 +28185,8 @@
      "id": "2026-singapore",
      "team": "Team Liquid",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -28416,8 +28416,8 @@
      "id": "2026-singapore",
      "team": "HEROIC",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -28449,8 +28449,8 @@
      "id": "2026-singapore",
      "team": "G2 Esports",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 3,
+     "place": "Semifinales"
     }
    ]
   },
@@ -28468,8 +28468,8 @@
      "id": "2026-singapore",
      "team": "DENDELE CS",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -28567,8 +28567,8 @@
      "id": "2026-singapore",
      "team": "Vitality",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -28674,8 +28674,8 @@
      "id": "2026-singapore",
      "team": "Eternal Fire",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -29112,8 +29112,8 @@
      "id": "2026-singapore",
      "team": "GOSH",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -29260,8 +29260,8 @@
      "id": "2026-singapore",
      "team": "Legacy",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -29382,8 +29382,8 @@
      "id": "2026-singapore",
      "team": "Team Liquid",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -29630,8 +29630,8 @@
      "id": "2026-singapore",
      "team": "FaZe Clan",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -29668,8 +29668,8 @@
      "id": "2026-singapore",
      "team": "Wildcard",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -29806,8 +29806,8 @@
      "id": "2026-singapore",
      "team": "Astralis",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -29879,8 +29879,8 @@
      "id": "2026-singapore",
      "team": "G2 Esports",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 3,
+     "place": "Semifinales"
     }
    ]
   },
@@ -29912,8 +29912,8 @@
      "id": "2026-singapore",
      "team": "FlyQuest",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -30373,8 +30373,8 @@
      "id": "2026-singapore",
      "team": "Team Falcons",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -30404,8 +30404,8 @@
      "id": "2026-singapore",
      "team": "MOUZ",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -30423,8 +30423,8 @@
      "id": "2026-singapore",
      "team": "HEROIC",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -30442,8 +30442,8 @@
      "id": "2026-singapore",
      "team": "The MongolZ",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -30635,8 +30635,8 @@
      "id": "2026-singapore",
      "team": "Imperial",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -30715,8 +30715,8 @@
      "id": "2026-singapore",
      "team": "MIBR",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -30727,8 +30727,8 @@
      "id": "2026-singapore",
      "team": "Team Falcons",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -31246,8 +31246,8 @@
      "id": "2026-singapore",
      "team": "Astralis",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -31409,8 +31409,8 @@
      "id": "2026-singapore",
      "team": "100 Thieves",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -31454,8 +31454,8 @@
      "id": "2026-singapore",
      "team": "MOUZ",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -31677,8 +31677,8 @@
      "id": "2026-singapore",
      "team": "G2 Esports",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 3,
+     "place": "Semifinales"
     }
    ]
   },
@@ -31884,8 +31884,8 @@
      "id": "2026-singapore",
      "team": "100 Thieves",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -31972,8 +31972,8 @@
      "id": "2026-singapore",
      "team": "DENDELE CS",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -32003,8 +32003,8 @@
      "id": "2026-singapore",
      "team": "Wildcard",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -32015,8 +32015,8 @@
      "id": "2026-singapore",
      "team": "Chinggis Warriors",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -32067,8 +32067,8 @@
      "id": "2026-singapore",
      "team": "Eternal Fire",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -32545,8 +32545,8 @@
      "id": "2026-singapore",
      "team": "Vitality",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -32564,8 +32564,8 @@
      "id": "2026-singapore",
      "team": "Chinggis Warriors",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -32797,8 +32797,8 @@
      "id": "2026-singapore",
      "team": "Astralis",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -32842,8 +32842,8 @@
      "id": "2026-singapore",
      "team": "Team Spirit",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -32952,8 +32952,8 @@
      "id": "2026-singapore",
      "team": "GOSH",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -32985,8 +32985,8 @@
      "id": "2026-singapore",
      "team": "M80",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -33030,8 +33030,8 @@
      "id": "2026-singapore",
      "team": "BetBoom Team",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -33075,8 +33075,8 @@
      "id": "2026-singapore",
      "team": "Imperial",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -33233,8 +33233,8 @@
      "id": "2026-singapore",
      "team": "G2 Esports",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 3,
+     "place": "Semifinales"
     }
    ]
   },
@@ -33591,8 +33591,8 @@
      "id": "2026-singapore",
      "team": "GOSH",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -33716,8 +33716,8 @@
      "id": "2026-singapore",
      "team": "Team Spirit",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -34126,8 +34126,8 @@
      "id": "2026-singapore",
      "team": "100 Thieves",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -34192,8 +34192,8 @@
      "id": "2026-singapore",
      "team": "Astralis",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -34265,8 +34265,8 @@
      "id": "2026-singapore",
      "team": "Ninjas in Pyjamas",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -34298,8 +34298,8 @@
      "id": "2026-singapore",
      "team": "Chinggis Warriors",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -34468,8 +34468,8 @@
      "id": "2026-singapore",
      "team": "PARIVISION",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -34508,8 +34508,8 @@
      "id": "2026-singapore",
      "team": "M80",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -34708,8 +34708,8 @@
      "id": "2026-singapore",
      "team": "HEROIC",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -35007,8 +35007,8 @@
      "id": "2026-singapore",
      "team": "Eternal Fire",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -35155,8 +35155,8 @@
      "id": "2026-singapore",
      "team": "MOUZ",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -35167,8 +35167,8 @@
      "id": "2026-singapore",
      "team": "Wildcard",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -35257,8 +35257,8 @@
      "id": "2026-singapore",
      "team": "Astralis",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -35440,8 +35440,8 @@
      "id": "2026-singapore",
      "team": "Lynn Vision",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -35480,8 +35480,8 @@
      "id": "2026-singapore",
      "team": "Ninjas in Pyjamas",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -35884,8 +35884,8 @@
      "id": "2026-singapore",
      "team": "HEROIC",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -35981,8 +35981,8 @@
      "id": "2026-singapore",
      "team": "M80",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -36042,8 +36042,8 @@
      "id": "2026-singapore",
      "team": "MOUZ",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -36235,8 +36235,8 @@
      "id": "2026-singapore",
      "team": "Imperial",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -36336,8 +36336,8 @@
      "id": "2026-singapore",
      "team": "G2 Esports",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 3,
+     "place": "Semifinales"
     }
    ]
   },
@@ -36554,8 +36554,8 @@
      "id": "2026-singapore",
      "team": "GOSH",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -36622,8 +36622,8 @@
      "id": "2026-singapore",
      "team": "The MongolZ",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -36716,8 +36716,8 @@
      "id": "2026-singapore",
      "team": "Team Falcons",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -36790,8 +36790,8 @@
      "id": "2026-singapore",
      "team": "Chinggis Warriors",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -36868,8 +36868,8 @@
      "id": "2026-singapore",
      "team": "Team Spirit",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -36892,8 +36892,8 @@
      "id": "2026-singapore",
      "team": "MIBR",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -37003,8 +37003,8 @@
      "id": "2026-singapore",
      "team": "MOUZ",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -37103,8 +37103,8 @@
      "id": "2026-singapore",
      "team": "Legacy",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -37256,8 +37256,8 @@
      "id": "2026-singapore",
      "team": "FaZe Clan",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 20,
+     "place": "Stage 1"
     }
    ]
   },
@@ -37481,8 +37481,8 @@
      "id": "2026-singapore",
      "team": "MIBR",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -37528,8 +37528,8 @@
      "id": "2026-singapore",
      "team": "FlyQuest",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -37615,8 +37615,8 @@
      "id": "2026-singapore",
      "team": "Imperial",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -37915,8 +37915,8 @@
      "id": "2026-singapore",
      "team": "Lynn Vision",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -37955,8 +37955,8 @@
      "id": "2026-singapore",
      "team": "Aurora",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -38129,8 +38129,8 @@
      "id": "2026-singapore",
      "team": "Aurora",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -38197,8 +38197,8 @@
      "id": "2026-singapore",
      "team": "Aurora",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -38247,8 +38247,8 @@
      "id": "2026-singapore",
      "team": "MOUZ",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -38332,8 +38332,8 @@
      "id": "2026-singapore",
      "team": "MOUZ",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -38384,8 +38384,8 @@
      "id": "2026-singapore",
      "team": "PARIVISION",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -38508,8 +38508,8 @@
      "id": "2026-singapore",
      "team": "Ninjas in Pyjamas",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -38527,8 +38527,8 @@
      "id": "2026-singapore",
      "team": "Ninjas in Pyjamas",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -38645,8 +38645,8 @@
      "id": "2026-singapore",
      "team": "Vitality",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -39010,8 +39010,8 @@
      "id": "2026-singapore",
      "team": "Lynn Vision",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -39545,8 +39545,8 @@
      "id": "2026-singapore",
      "team": "Team Falcons",
      "role": "coach",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -39592,8 +39592,8 @@
      "id": "2026-singapore",
      "team": "Team Spirit",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   },
@@ -39632,8 +39632,8 @@
      "id": "2026-singapore",
      "team": "BetBoom Team",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 18,
+     "place": "Stage 3"
     }
    ]
   },
@@ -39689,8 +39689,8 @@
      "id": "2026-singapore",
      "team": "PARIVISION",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 19,
+     "place": "Stage 2"
     }
    ]
   },
@@ -39804,8 +39804,8 @@
      "id": "2026-singapore",
      "team": "Vitality",
      "role": "player",
-     "rank": null,
-     "place": "En juego"
+     "rank": 5,
+     "place": "Cuartos de final"
     }
    ]
   }
