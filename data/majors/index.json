@@ -1,7 +1,7 @@
 {
  "current": "2027-buenos-aires",
  "source": "Liquipedia (CC-BY-SA 3.0)",
- "checked": "2026-12-24T00:49:42Z",
+ "checked": "2026-12-24T06:51:25Z",
  "calls": 2,
  "majors": [
   {
@@ -752,10 +752,11 @@
    "loaded": false,
    "frozen": false,
    "checked": "2026-12-24T00:49:42Z",
-   "empty": [],
-   "tries_empty": 0,
+   "error": "",
+   "tries": 0,
    "parser": 5,
-   "tries": 0
+   "empty": [],
+   "tries_empty": 0
   },
   {
    "id": "2027-shanghai",
@@ -787,7 +788,11 @@
    "tries_empty": 0
   }
  ],
- "errors": [],
- "alerts": [],
- "alertRuns": 0
+ "errors": [
+  "Major de Buenos Aires 2027: Liquipedia pidió esperar (429); se sigue en la próxima ejecución"
+ ],
+ "alerts": [
+  "El Major del Pick'em no se pudo actualizar: Major de Buenos Aires 2027: Liquipedia pidió esperar (429); se sigue en la próxima ejecución"
+ ],
+ "alertRuns": 1
 }
