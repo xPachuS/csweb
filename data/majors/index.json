@@ -1,7 +1,7 @@
 {
  "current": "2027-buenos-aires",
  "source": "Liquipedia (CC-BY-SA 3.0)",
- "checked": "2026-12-25T06:45:44Z",
+ "checked": "2026-12-25T14:20:51Z",
  "calls": 2,
  "majors": [
   {
@@ -751,7 +751,7 @@
    "pickem": true,
    "loaded": false,
    "frozen": false,
-   "checked": "2026-12-25T06:45:44Z",
+   "checked": "2026-12-25T14:20:51Z",
    "empty": [],
    "tries_empty": 0,
    "parser": 5,
